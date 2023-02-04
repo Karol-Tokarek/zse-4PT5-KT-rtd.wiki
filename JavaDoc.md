@@ -12,4 +12,4 @@ To narzędzie jest dostarczane wraz z `JDK` przez firmę Oracle
 `javadoc *.java`
 
 ## Wynik
-![Fotka wyniku](https://imgur.com/a/9SVudUa)
+![Fotka wyniku](https://i.imgur.com/jRkQHQZ.png)
