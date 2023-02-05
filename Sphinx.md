@@ -16,4 +16,8 @@ To narzędzie jest dostępne jako moduł do instalacji z managera pakietów pip 
 `sphinx-build -b [format] [sourcedir] [builddir]`
 
 `sphinx-build -b html katalogKlas mojaDokumentacja`
+
 ## Wynik
+
+![Fotka wyniku](https://i.imgur.com/5jeTiMC.png)
+![Fotka wyniku](https://i.imgur.com/XKjwx5j.png)
