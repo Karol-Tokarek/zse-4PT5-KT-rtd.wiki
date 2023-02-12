@@ -5,4 +5,5 @@
 * E-mail: karol.tokarek@zsegw.pl
 *  Phone: 783-366-091
 *  School: ZSE, Dąbrowskiego 33, Gorzów Wlkp.
-*  Link RtD: tutaj link do RTD
+*  Link RtD: [https://zse-4pt5-kt-rtd.readthedocs.io/en/docs/index.html
+](https://zse-4pt5-kt-rtd.readthedocs.io/en/docs/index.html)
